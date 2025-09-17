@@ -1,16 +1,40 @@
-## Hi there 👋
+# Comix Life 🌟
 
-<!--
-**comixlife/comixlife** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Comix Life**, renkli, konforlu ve modern çocuk giyim markasının resmi e-ticaret web sitesidir.  
+Bu repo, markamızın **Shopify teması ve özelleştirmeleri** için kullanılmaktadır.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Özellikler
+- Shopify tabanlı e-ticaret altyapısı  
+- Tema özelleştirmeleri (Liquid, CSS, JS)  
+- Mobil uyumlu modern tasarım  
+- Hızlı ve güvenli ödeme sistemleri (PayTR entegrasyonu)  
+- SEO uyumlu yapı  
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+- **Shopify Theme (Liquid)**
+- **HTML, CSS, JavaScript**
+- **Shopify Apps & Custom Sections**
+
+---
+
+## 📦 Kurulum
+Bu repo, Shopify üzerinde tema olarak kullanılmaktadır.  
+
+1. Shopify yönetim panelinden yeni bir tema oluşturun.  
+2. Bu repodaki dosyaları Shopify temanızın içine aktarın.  
+3. Gerekli ayarları `theme.liquid`, `config/settings_schema.json` ve özel section dosyaları üzerinden yapın.  
+
+---
+
+## 🌍 Canlı Site
+[https://comixlife.com](https://comixlife.com)
+
+---
+
+## 📄 Lisans
+Bu proje **Ajans Su & Valmera Holding** bünyesinde geliştirilmiştir.  
+Tüm hakları saklıdır © 2025
